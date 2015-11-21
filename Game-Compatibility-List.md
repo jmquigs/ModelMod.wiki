@@ -5,9 +5,9 @@ Note, even if a game is listed as "working" here, that doesn't mean you should u
 ## Working Games
 
 * Dragon Age 2
-   * Works, some models not supported due to use vertex stream 1 (or higher)
+   * Works, some models not supported due to use of vertex stream 1 (or higher)
 * Guild Wars 1
-   * Works, but only for characters, because you need to make inventory swaps to force GPU rendering.  You can use [Guild Wars Dress Up](http://argos-soft.net/Archive/GwDressUp/) to experiment with models.  For instance, to snap Mesmer armor you should use "Canthan" gloves, and use any body/leg/food armor other than canthan.  Complete matching armor sets will usually use CPU rendering, which is not supported.
+   * Works, but only for characters, because you need to make inventory swaps to force GPU rendering.  You can use [Guild Wars Dress Up](http://argos-soft.net/Archive/GwDressUp/) to experiment with models.  For instance, to snap Mesmer armor you should use "Canthan" gloves, and use any body/leg/foot armor other than canthan.  Complete matching armor sets will usually use CPU rendering, which is not supported.
 * Guild Wars 2
    * Haven't tested it in a while, but it was working earlier.
 * Skyrim
