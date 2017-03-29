@@ -14,7 +14,10 @@ Note, even if a game is listed as "working" here, that doesn't mean you should u
 
 
 * Guild Wars 2
-   * Works, for the most part.  
+   * Works generally.  Has performance issues in intense scenes (WvW, Tarir).  May crash the game after a few hours.
+   * You must use the 32-bit version of GW2.  In the ModelMod launcher, after creating a profile for GW2, 
+   select "Game Profile..." and enter "-32" in the command line arguments.  Also make sure "Reverse game normals"
+   is checked (otherwise your your models will have funky lighting problems while in-game).
    * Legality assessment: I suspect the user agreement prohibits this kind of program, specifically [Section 8](https://www.guildwars2.com/en/legal/guild-wars-2-user-agreement/).  The program 
 _may_ be acceptable when compared with the ["official statement on mods"](https://forum-en.guildwars2.com/forum/support/support/Policy-3rd-Party-Programs-Multi-Boxing-Macros/first#post354869).  
    * Without a public a statement of tolerance from the developer, you risk your account being banned by using this program.
