@@ -4,7 +4,7 @@ The following games are at least somewhat compatibility with ModelMod.  I don't 
 * Guild Wars 2
    * Likely will crash in very complex scenes (most Meta events).  This is fixed in the upcoming 64 bit version, but will still be an issue in 32 bit.
    * Will degrade performance in complex scenes.  This is partially addressed in the upcoming 64 bit version, which
-   adds a minimum framerate cutoff.
+   has better baseline performance and adds a low-framerate cutoff.
 * Skyrim (Original 32 bit)
 * Dragon Age
 * Dragon Age 2
